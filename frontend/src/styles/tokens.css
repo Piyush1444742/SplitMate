@@ -1,0 +1,22 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b0f14;
+  --sidebar: #0d1218;
+  --surface: #111820;
+  --surface-raised: #151e28;
+  --surface-hover: #1b2632;
+  --border: #25313d;
+  --border-soft: #1d2833;
+  --text: #f3f6fa;
+  --text-soft: #c1cad5;
+  --muted: #8290a0;
+  --yellow: #F2C45A;
+  --yellow-hover: #DDAF3F;
+  --yellow-text: #19170d;
+  --green: #45d6a0;
+  --red: #ff777f;
+  --purple: #b4a0ff;
+  --orange: #ffb86b;
+  --radius: 18px;
+  --shadow: 0 12px 36px rgba(0,0,0,.15);
+}

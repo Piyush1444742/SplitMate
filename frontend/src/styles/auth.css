@@ -1,0 +1,472 @@
+
+/* ========================================
+   SplitMate Living — Authentication Styles
+   Theme: Dark navy + pale yellow
+   ======================================== */
+
+/* Main authentication page */
+.auth-screen {
+  min-height: 100vh;
+  box-sizing: border-box;
+  background:
+    radial-gradient(
+      ellipse at 15% 15%,
+      #1d2832 0,
+      transparent 42%
+    ),
+    #0b1015;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  gap: 18px;
+  color: #f2f4f7;
+  position: relative;
+}
+
+/* Authentication card */
+.auth-card {
+  width: min(100%, 440px);
+  box-sizing: border-box;
+  background: #121a22;
+  border: 1px solid #29343e;
+  border-radius: 22px;
+  padding: 34px;
+  box-shadow: 0 24px 80px #0005;
+  flex-shrink: 0;
+}
+
+/* Brand */
+.auth-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.auth-brand b {
+  color: var(--yellow);
+}
+
+.auth-logo {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: var(--yellow);
+  color: #15191c;
+  flex-shrink: 0;
+}
+
+/* Heading */
+.auth-heading {
+  margin: 30px 0 24px;
+}
+
+.auth-kicker {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 10px;
+  letter-spacing: 1.3px;
+  color: var(--yellow);
+  font-weight: 700;
+}
+
+.auth-heading h1 {
+  font-size: 28px;
+  margin: 12px 0 8px;
+}
+
+.auth-heading p {
+  margin: 0;
+  color: #9ba8b5;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Form */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12px;
+  color: #c6ced7;
+  font-weight: 600;
+}
+
+.auth-form input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  border: 1px solid #303b46;
+  background: #0d1319;
+  color: #f2f4f7;
+  border-radius: 10px;
+  padding: 12px 13px;
+  font: inherit;
+  font-weight: 400;
+  outline: none;
+}
+
+.auth-form input:focus {
+  border-color: var(--yellow);
+  box-shadow: 0 0 0 3px var(--yellow)1b;
+}
+
+/* Input icons */
+.auth-input-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.auth-input-icon svg {
+  position: absolute;
+  left: 12px;
+  color: #7d8a97;
+  pointer-events: none;
+}
+
+.auth-input-icon input {
+  padding-left: 39px;
+}
+
+/* OTP input */
+.auth-otp {
+  text-align: center;
+  font-size: 24px !important;
+  letter-spacing: 9px;
+  font-weight: 700 !important;
+}
+
+/* Primary button */
+.auth-submit {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 5px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--yellow);
+  color: #171a1d;
+  padding: 13px 16px;
+  font-size: 13px;
+  font-weight: 800;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.auth-submit:hover {
+  background: var(--yellow-hover);
+}
+
+.auth-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+/* Login / registration switch */
+.auth-switch {
+  text-align: center;
+  font-size: 12px;
+  color: #9ba8b5;
+  margin-top: 23px;
+}
+
+.auth-switch button,
+.auth-back {
+  background: none;
+  border: 0;
+  color: var(--yellow);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-back {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 15px auto 0;
+}
+
+/* Feedback messages */
+.auth-message {
+  border-radius: 9px;
+  padding: 11px 12px;
+  font-size: 12px;
+  margin-bottom: 16px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.auth-message--error {
+  background: #421f25;
+  color: #ffb7bf;
+  border: 1px solid #70333d;
+}
+
+.auth-message--success {
+  background: #18372c;
+  color: #a9ebc9;
+  border: 1px solid #2a5946;
+}
+
+/* Security footer */
+.auth-secure {
+  border-top: 1px solid #28323c;
+  padding-top: 18px;
+  margin-top: 23px;
+  color: #7f8d9b;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.auth-secure svg {
+  color: var(--yellow);
+  flex-shrink: 0;
+}
+
+/* Tagline: stays separate from the card */
+.auth-side-note {
+  position: static;
+  width: 100%;
+  max-width: 440px;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0 8px;
+  text-align: center;
+  color: #c6ced7;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Loading screen */
+.auth-loading {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #0b1015;
+  color: var(--yellow);
+}
+
+/* ========================================
+   Signed-in user bar and logout button
+   ======================================== */
+
+.auth-userbar {
+  position: fixed;
+  top: 12px;
+  right: 16px;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  box-sizing: border-box;
+  padding: 8px 12px;
+
+  background: #111820;
+  border: 1px solid #303b46;
+  border-radius: 10px;
+
+  font-size: 11px;
+  color: #b9c3cc;
+}
+
+.auth-userbar b {
+  color: var(--yellow);
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.auth-userbar button {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  box-sizing: border-box;
+  border: 0;
+  background: var(--yellow);
+  color: #171a1d;
+  border-radius: 6px;
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-userbar button:hover {
+  background: var(--yellow-hover);
+}
+
+/* ========================================
+   Responsive styles
+   ======================================== */
+
+@media (max-width: 520px) {
+  .auth-screen {
+    padding: 20px 16px;
+    gap: 14px;
+  }
+
+  .auth-card {
+    padding: 25px 21px;
+    border-radius: 17px;
+  }
+
+  .auth-heading h1 {
+    font-size: 25px;
+  }
+
+  .auth-side-note {
+    font-size: 12px;
+  }
+
+  
+/* Account and logout section in the sidebar */
+.sidebar-account {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 16px 12px 12px;
+  padding: 14px;
+  background: #111820;
+  border: 1px solid #303b46;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.sidebar-account-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.sidebar-account-label {
+  color: #7f8d9b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.sidebar-account-info strong {
+  color: #f2f4f7;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.sidebar-logout {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #303b46;
+  border-radius: 8px;
+  background: var(--yellow);
+  color: #171a1d;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.sidebar-logout:hover {
+  background: var(--yellow-hover);
+}
+
+
+  .auth-userbar button {
+    padding: 7px 9px;
+  }
+}
+
+@media (max-width: 360px) {
+  .auth-card {
+    padding: 22px 16px;
+  }
+
+  .auth-userbar {
+    gap: 6px;
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+
+  .auth-userbar button {
+    padding: 6px 8px;
+    font-size: 11px;
+  }
+}
+
+.sidebar-account {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 12px;
+  background: #111820;
+  border: 1px solid #303b46;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.sidebar-account-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.sidebar-account-label {
+  color: #7f8d9b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.sidebar-account-info strong {
+  color: #f2f4f7;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.sidebar-logout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--yellow);
+  color: #171a1d;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sidebar-logout:hover {
+  background: var(--yellow-hover);
+}
