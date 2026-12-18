@@ -1,9 +1,3 @@
--- Run this only after Stage 3 has started once and created its schema.
--- This copies data; it does not modify or delete anything in splitmate_live2.
--- Make a MySQL backup before running any migration.
--- Existing members remain unlinked to accounts until the matching user claims
--- the legacy household or accepts an invitation.
-
 INSERT IGNORE INTO splitmate_stage3.app_users
     (id, name, email, password_hash, email_verified, created_at)
 SELECT id, name, email, password_hash, email_verified, created_at
